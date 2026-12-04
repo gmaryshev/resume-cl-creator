@@ -4,4 +4,5 @@
 - Double check the documents to make sure that the text is all 
   correct and sounds natural e.g. don't randomly name a section "Access Projects" 
   instead of "Projects", "Access Projects" sounds unnatural
-- cover letter: make it sound profession and natural like a the way a human word write one. 
+- cover letter: make it sound professional and natural like a the way a human word write one. 
+- check the length of sentences: do not make a line less than 3 words for bullet points 
